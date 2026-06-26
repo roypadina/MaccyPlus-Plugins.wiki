@@ -2,7 +2,7 @@
 
 ← [JavaScript Plugins](./JavaScript-Plugins) | [Home](./Home) →
 
-See also [docs/publishing.md](https://github.com/roypadina/maccay-plugins/blob/main/docs/publishing.md) and [CONTRIBUTING.md](https://github.com/roypadina/maccay-plugins/blob/main/CONTRIBUTING.md).
+See also [docs/publishing.md](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/docs/publishing.md) and [CONTRIBUTING.md](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/CONTRIBUTING.md).
 
 ---
 
@@ -27,7 +27,7 @@ See also [docs/publishing.md](https://github.com/roypadina/maccay-plugins/blob/m
   "capabilities": [],
   "source": {
     "type": "github",
-    "repo": "roypadina/maccay-plugins",
+    "repo": "roypadina/MaccyPlus-Plugins",
     "ref": "main",
     "path": "plugins/com.yourname.myplugin"
   },

@@ -11,7 +11,7 @@
 1. Open **MaccyPlus → Settings → Plugins**.
 2. Click **Add Marketplace** and paste:
    ```
-   https://raw.githubusercontent.com/roypadina/maccay-plugins/main/marketplace.json
+   https://raw.githubusercontent.com/roypadina/MaccyPlus-Plugins/main/marketplace.json
    ```
 3. Browse and install.
 

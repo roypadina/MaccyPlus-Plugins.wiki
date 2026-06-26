@@ -2,7 +2,7 @@
 
 ← [Manifest Reference](./Manifest-Reference) | [JavaScript Plugins](./JavaScript-Plugins) →
 
-Full reference for declarative engine transform ops and predicate tree nodes. See also [docs/declarative-plugins.md](https://github.com/roypadina/maccay-plugins/blob/main/docs/declarative-plugins.md).
+Full reference for declarative engine transform ops and predicate tree nodes. See also [docs/declarative-plugins.md](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/docs/declarative-plugins.md).
 
 ---
 

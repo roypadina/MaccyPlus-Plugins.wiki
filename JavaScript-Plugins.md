@@ -2,7 +2,7 @@
 
 ← [Declarative Plugins](./Declarative-Plugins) | [Publishing to the Marketplace](./Publishing-to-the-Marketplace) →
 
-See also [docs/javascript-plugins.md](https://github.com/roypadina/maccay-plugins/blob/main/docs/javascript-plugins.md).
+See also [docs/javascript-plugins.md](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/docs/javascript-plugins.md).
 
 ---
 

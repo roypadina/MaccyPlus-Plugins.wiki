@@ -1,6 +1,6 @@
 # MaccyPlus Plugins Wiki
 
-Welcome to the official MaccyPlus plugin marketplace wiki. This is the companion wiki for the [maccay-plugins](https://github.com/roypadina/maccay-plugins) repository.
+Welcome to the official MaccyPlus plugin marketplace wiki. This is the companion wiki for the [MaccyPlus-Plugins](https://github.com/roypadina/MaccyPlus-Plugins) repository.
 
 ---
 
@@ -35,6 +35,6 @@ Providers use one of two engines: `declarative` (pure JSON) or `javascript` (san
 
 ## Quick links
 
-- [Browse plugins](https://github.com/roypadina/maccay-plugins/tree/main/plugins)
-- [Submit a plugin](https://github.com/roypadina/maccay-plugins/blob/main/CONTRIBUTING.md)
-- [Open an issue](https://github.com/roypadina/maccay-plugins/issues)
+- [Browse plugins](https://github.com/roypadina/MaccyPlus-Plugins/tree/main/plugins)
+- [Submit a plugin](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/CONTRIBUTING.md)
+- [Open an issue](https://github.com/roypadina/MaccyPlus-Plugins/issues)

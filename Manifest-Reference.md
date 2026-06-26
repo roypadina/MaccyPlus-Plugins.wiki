@@ -2,7 +2,7 @@
 
 ← [Building Plugins](./Building-Plugins) | [Declarative Plugins](./Declarative-Plugins) →
 
-Full field-by-field reference for `plugin.json`. See also [docs/authoring.md](https://github.com/roypadina/maccay-plugins/blob/main/docs/authoring.md) in the repo.
+Full field-by-field reference for `plugin.json`. See also [docs/authoring.md](https://github.com/roypadina/MaccyPlus-Plugins/blob/main/docs/authoring.md) in the repo.
 
 ---
 
