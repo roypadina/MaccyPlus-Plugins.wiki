@@ -1,12 +1,12 @@
-# Maccay Plugins Wiki
+# MaccyPlus Plugins Wiki
 
-Welcome to the official Maccay plugin marketplace wiki. This is the companion wiki for the [maccay-plugins](https://github.com/roypadina/maccay-plugins) repository.
+Welcome to the official MaccyPlus plugin marketplace wiki. This is the companion wiki for the [maccay-plugins](https://github.com/roypadina/maccay-plugins) repository.
 
 ---
 
-## What is Maccay?
+## What is MaccyPlus?
 
-[Maccay](https://github.com/roypadina/Maccay) is a macOS clipboard manager. The plugin system lets you add custom conditions and actions that fire when you copy or paste.
+[MaccyPlus](https://github.com/roypadina/maccyplus) is a macOS clipboard manager. The plugin system lets you add custom conditions and actions that fire when you copy or paste.
 
 ---
 

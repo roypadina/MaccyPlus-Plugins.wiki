@@ -8,7 +8,7 @@
 
 ### From the marketplace
 
-1. Open **Maccay → Settings → Plugins**.
+1. Open **MaccyPlus → Settings → Plugins**.
 2. Click **Add Marketplace** and paste:
    ```
    https://raw.githubusercontent.com/roypadina/maccay-plugins/main/marketplace.json
@@ -17,7 +17,7 @@
 
 ### Local folder (development)
 
-1. Open **Maccay → Settings → Plugins**.
+1. Open **MaccyPlus → Settings → Plugins**.
 2. Click **Add Local Folder** and point it at your plugin folder.
 
 ---
@@ -48,7 +48,7 @@ Create `my-plugin/plugin.json`:
 }
 ```
 
-Point Maccay at the folder. The action appears immediately. No build step.
+Point MaccyPlus at the folder. The action appears immediately. No build step.
 
 ---
 

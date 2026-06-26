@@ -16,7 +16,7 @@ Full field-by-field reference for `plugin.json`. See also [docs/authoring.md](ht
 | `description` | string | yes | Non-empty. **Max 120 characters.** |
 | `longHelp` | string | no | Extended description. No length limit. |
 | `author` | object | no | `{ "name": "...", "url": "..." }` — `url` optional. |
-| `minAppVersion` | string | no | Minimum Maccay version. |
+| `minAppVersion` | string | no | Minimum MaccyPlus version. |
 | `capabilities` | array | yes | Declare all resource access. Use `[]` if none. |
 | `providers` | array | yes | Non-empty. At least one provider required. |
 

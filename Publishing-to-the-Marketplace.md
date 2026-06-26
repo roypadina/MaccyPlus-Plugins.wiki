@@ -55,7 +55,7 @@ The `sha256` must equal the lowercase hex SHA-256 of the committed `plugin.json`
 
 ## Local development
 
-Point Maccay at a local folder (Settings → Plugins → Add Local Folder). No sha256 needed. Edit and reload to iterate.
+Point MaccyPlus at a local folder (Settings → Plugins → Add Local Folder). No sha256 needed. Edit and reload to iterate.
 
 ---
 
